@@ -1,9 +1,14 @@
 # Connect
 
-- Rebranding ID: 683983fec58a2dddbb722025
-- User ID: 683983ecc58a2dddbb72171c
-- App name: Connect
-- Product name: Button Sender
+Connect by Connect.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/ba470cf9-3be8-4993-9ccb-2df116f4254a.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/ba470cf9-3be8-4993-9ccb-2df116f4254a.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/fastmedia/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Connect** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/fastmedia/releases/latest) and reinstall.
